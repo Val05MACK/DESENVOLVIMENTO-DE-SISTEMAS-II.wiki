@@ -1,0 +1,4 @@
+TG1 - Cenário de negócio, concepção do sistema e modelo de caso de uso
+
+* Cenário de negócio / Concepção:
+As lojas MIEV, uma influente rede de departamentos na região de São Paulo, têm se destacado pelas vendas presenciais, mas percebeu a necessidade de expandir suas operações para o comércio eletrônico. Diante disso, está em desenvolvimento um novo projeto de software para criar uma plataforma de e-commerce, visando alcançar um maior número de clientes e integrar eficientemente os pontos de distribuição dos produtos. Este projeto busca oferecer uma experiência de compra online competitiva e ágil, melhorando a eficiência das entregas em todo o Brasil. Os clientes beneficiados serão consumidores que preferem comprar online, enquanto os usuários do sistema incluem a equipe interna de vendas, operadores de logística, e suporte ao cliente. A qualidade do produto será medida pela sua disponibilidade, usabilidade, escalabilidade, segurança, e eficiência.
