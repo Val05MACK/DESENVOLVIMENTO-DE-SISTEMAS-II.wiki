@@ -9,17 +9,17 @@ Procurar produto de desejo: O usuário procura em nosso sistema o objeto de dese
 
 Efetuar Login/cadastro: Após adicionar produtos ao carrinho é necessário q efetue o login ou cadastro caso seja a primeira compra. Na página de dados pessoais será necessário colocar todos os dados referente ao local de entrega e  documentos do usuário. 
 
-Escolher forma de pagamento: Com o loguin pronto podemos seguir para a parte de pagamento do produto, será necessário escolher entre cartão de crédtio, débito, boleto bancário e pix. Ao escolher uma das opções de cartões é necessário informar nos campos necessários os dados do cartão, caso escolha o boleto bancário, o sistema irá gerar o boleto e encaminhar no e-mail cadastrado e por fim caso o pix seja a escolha deverá aguardar o sistema gerar o código para pagamento e o qrcode. Após isso é só aguardar a confirmação do pagamento. 
+Escolher forma de pagamento: Com o login pronto podemos seguir para a parte de pagamento do produto, será necessário escolher entre cartão de crédito, débito, boleto bancário e pix. Ao escolher uma das opções de cartões é necessário informar nos campos necessários os dados do cartão, caso escolha o boleto bancário, o sistema irá gerar o boleto e encaminhar no e-mail cadastrado e por fim caso o pix seja a escolha deverá aguardar o sistema gerar o código para pagamento e o Qrcode. Após isso é só aguardar a confirmação do pagamento. 
 
 
-Confirir status do pedido: Depois da confirmação do pedido uma nova abe abrirá com o número do pedido e seu  status, onde o usuário podera confirir onde seu pedido se encontra: separação,em rota, entregue, com o código de rastreio pelos correios. 
+Conferir status do pedido: Depois da confirmação do pedido uma nova abe abrirá com o número do pedido e seu  status, onde o usuário poderá conferir onde seu pedido se encontra: separação, em rota, entregue, com o código de rastreio pelos correios. 
 
 Confirmar recebimento do pedido: 
 Após os status do pedido se encontrar em "entregue" aparecerá um botão escrito "confirmar pedido" e outro "relatar problema" e assim a operação será encerrada. 
 
-Deixar avaliação: Após o pedido ser entregue será possível fazer uma avaliação tanto do site quanto do produto em específico, atravéz de fotos e comentários, tanto na página inicial(quando se tratar da nossa empresa) quanto na de cada produto avaliado. 
+Deixar avaliação: Após o pedido ser entregue será possível fazer uma avaliação tanto do site quanto do produto em específico, através de fotos e comentários, tanto na página inicial(quando se tratar da nossa empresa) quanto na de cada produto avaliado. 
 
-Relatar problema: Caso após o pedido constar como entregue e não tenha sido recebi é possível entrar em contato com o nosso número no rodapé da página ou abrir um formulário com uma explição do problema que será enviado aos nossos analistas para resolverem da melhor forma.
+Relatar problema: Caso após o pedido constar como entregue e não tenha sido recebi é possível entrar em contato com o nosso número no rodapé da página ou abrir um formulário com uma explicação do problema que será enviado aos nossos analistas para resolverem da melhor forma.
 
 * Diagrama de caso:
 ![Captura de tela 2024-08-28 132417](https://github.com/user-attachments/assets/1cd83136-5f08-4abe-9941-d3e6a7de76e8)
@@ -27,27 +27,12 @@ Relatar problema: Caso após o pedido constar como entregue e não tenha sido re
 * Caso de Uso:
 ![image](https://github.com/user-attachments/assets/bd517b0f-5e60-4514-8271-ec307db164c7)
 
-*Caso Crítico: 
+*Especificação de caso de Uso: 
 
-Finalização da compra
-Após o cliente colocar os produtos no carrinho de compras, ele inicia o processo
-de pedido. O sistema deve permitir ao cliente selecionar a forma de pagamento,
-fornecer informações de entrega, revisar o pedido e confirmar a compra. O
-sistema então verifica se os produtos estão com disponibilidade no estoque,
-processa o pagamento e confirma o pedido. Caso ocorra algum problema, como
-erro de pagamento, o sistema notifica o cliente e sugere alternativas, como tentar
-outra forma de pagamento ou ajustar o pedido.
-Pré-condições: O cliente precisa ter uma conta criada e estar logado no sistema.
-Pós-condições: O pedido é concluído, o pagamento é aprovado, e o cliente recebe
-uma confirmação do pedido por e-mail ou notificação.
-Alternativa de fluxo: Se algum produto no carrinho estiver indisponível, o sistema
-notifica o cliente e propõe alternativas.
-Fluxo Principal:
-- O cliente acessa o carrinho de compras.
-- O cliente revisa os produtos e os preços no carrinho.
-- O cliente seleciona a forma de pagamento.
-- O cliente insere ou confirma os dados de entrega.
-- O cliente revisa todo o pedido e finaliza a compra.
-- O sistema verifica a disponibilidade dos produtos e processa o pagamento.
-- O sistema confirma a compra e gera um número de pedido.
-- O cliente recebe a confirmação e os detalhes do pedido.
+![image](https://github.com/user-attachments/assets/e94e721e-bcdc-4cfb-bf4f-2817ecf8566c)
+
+![image](https://github.com/user-attachments/assets/8475e766-df85-40ef-8674-446a445078ea)
+
+![image](https://github.com/user-attachments/assets/71c04e54-4f87-4a2f-8e43-0af343b9a438)
+
+
