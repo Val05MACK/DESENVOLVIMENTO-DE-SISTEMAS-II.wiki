@@ -26,3 +26,28 @@ Relatar problema: Caso após o pedido constar como entregue e não tenha sido re
 
 * Caso de Uso:
 ![image](https://github.com/user-attachments/assets/bd517b0f-5e60-4514-8271-ec307db164c7)
+
+*Caso Crítico: 
+
+Finalização da compra
+Após o cliente colocar os produtos no carrinho de compras, ele inicia o processo
+de pedido. O sistema deve permitir ao cliente selecionar a forma de pagamento,
+fornecer informações de entrega, revisar o pedido e confirmar a compra. O
+sistema então verifica se os produtos estão com disponibilidade no estoque,
+processa o pagamento e confirma o pedido. Caso ocorra algum problema, como
+erro de pagamento, o sistema notifica o cliente e sugere alternativas, como tentar
+outra forma de pagamento ou ajustar o pedido.
+Pré-condições: O cliente precisa ter uma conta criada e estar logado no sistema.
+Pós-condições: O pedido é concluído, o pagamento é aprovado, e o cliente recebe
+uma confirmação do pedido por e-mail ou notificação.
+Alternativa de fluxo: Se algum produto no carrinho estiver indisponível, o sistema
+notifica o cliente e propõe alternativas.
+Fluxo Principal:
+- O cliente acessa o carrinho de compras.
+- O cliente revisa os produtos e os preços no carrinho.
+- O cliente seleciona a forma de pagamento.
+- O cliente insere ou confirma os dados de entrega.
+- O cliente revisa todo o pedido e finaliza a compra.
+- O sistema verifica a disponibilidade dos produtos e processa o pagamento.
+- O sistema confirma a compra e gera um número de pedido.
+- O cliente recebe a confirmação e os detalhes do pedido.
