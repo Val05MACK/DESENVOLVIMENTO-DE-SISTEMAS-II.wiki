@@ -29,10 +29,11 @@ Relatar problema: Caso após o pedido constar como entregue e não tenha sido re
 
 *Especificação de caso de Uso: 
 
-![image](https://github.com/user-attachments/assets/e94e721e-bcdc-4cfb-bf4f-2817ecf8566c)
+![image](https://github.com/user-attachments/assets/3f9b4acc-31d7-4b1f-a523-8f7efa7e12f8)
 
-![image](https://github.com/user-attachments/assets/8475e766-df85-40ef-8674-446a445078ea)
 
-![image](https://github.com/user-attachments/assets/71c04e54-4f87-4a2f-8e43-0af343b9a438)
+![image](https://github.com/user-attachments/assets/a9390551-9082-4ba4-bfd0-4e91d6ad3f20)
 
+
+![image](https://github.com/user-attachments/assets/d49de419-b622-434d-9f1a-99475feeb26e)
 
