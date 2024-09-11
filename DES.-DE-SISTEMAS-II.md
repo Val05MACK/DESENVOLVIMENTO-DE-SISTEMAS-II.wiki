@@ -14,8 +14,8 @@ Os clientes beneficiados serão consumidores que preferem comprar online, enquan
 * Modelo de caso de uso:
 
 Identificar casos de uso de negócio por ator (cumprir metas do usuário);
-Usuário: alguém que interage diretamente com o sistema (por exemplo, cliente).
-Gerente: um administrador deseja gerenciar o estoque ou monitorar vendas.
+* Usuário: alguém que interage diretamente com o sistema (por exemplo, cliente).
+* Gerente: um administrador deseja gerenciar o estoque ou monitorar vendas.
 
 Descrever os casos de uso de forma resumida;
 1. Procurar produto de desejo: O usuário busca um produto no sistema, adiciona ao carrinho e visualiza o valor parcial. O gerente monitora as vendas e o comportamento de busca dos usuários.
