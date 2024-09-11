@@ -1,6 +1,6 @@
 TG1 - Cenário de negócio, concepção do sistema e modelo de caso de uso
 
-*Cenário de negócio / Concepção:
+* Cenário de negócio / Concepção:
 
 O problema ou oportunidade percebida;
 As lojas MIEV, uma influente rede de departamentos na região de São Paulo, têm se destacado pelas vendas presenciais, mas percebeu a necessidade de expandir suas operações para o comércio eletrônico.
@@ -12,6 +12,7 @@ Identifique os clientes, usuários e demais envolvidos/impactados com o p
 Os clientes beneficiados serão consumidores que preferem comprar online, enquanto os usuários do sistema incluem a equipe interna de vendas, operadores de logística, e suporte ao cliente. 
 
 * Modelo de caso de uso:
+
 Identificar casos de uso de negócio por ator (cumprir metas do usuário);
 Usuário: alguém que interage diretamente com o sistema (por exemplo, cliente).
 Gerente: um administrador deseja gerenciar o estoque ou monitorar vendas.
