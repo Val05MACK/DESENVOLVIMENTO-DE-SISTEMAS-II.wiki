@@ -21,8 +21,6 @@ Deixar avaliação: Após o pedido ser entregue será possível fazer uma avalia
 
 Relatar problema: Caso após o pedido constar como entregue e não tenha sido recebi é possível entrar em contato com o nosso número no rodapé da página ou abrir um formulário com uma explicação do problema que será enviado aos nossos analistas para resolverem da melhor forma.
 
-* Diagrama de caso:
-![Captura de tela 2024-08-28 132417](https://github.com/user-attachments/assets/1cd83136-5f08-4abe-9941-d3e6a7de76e8)
 
 * Caso de Uso:
 ![image](https://github.com/user-attachments/assets/bd517b0f-5e60-4514-8271-ec307db164c7)
