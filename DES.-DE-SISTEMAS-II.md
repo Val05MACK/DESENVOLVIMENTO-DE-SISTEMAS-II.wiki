@@ -1,37 +1,36 @@
 TG1 - Cenário de negócio, concepção do sistema e modelo de caso de uso
 
-* Cenário de negócio / Concepção:
-As lojas MIEV, uma influente rede de departamentos na região de São Paulo, têm se destacado pelas vendas presenciais, mas percebeu a necessidade de expandir suas operações para o comércio eletrônico. Diante disso, está em desenvolvimento um novo projeto de software para criar uma plataforma de e-commerce, visando alcançar um maior número de clientes e integrar eficientemente os pontos de distribuição dos produtos. Este projeto busca oferecer uma experiência de compra online competitiva e ágil, melhorando a eficiência das entregas em todo o Brasil. Os clientes beneficiados serão consumidores que preferem comprar online, enquanto os usuários do sistema incluem a equipe interna de vendas, operadores de logística, e suporte ao cliente. A qualidade do produto será medida pela sua disponibilidade, usabilidade, escalabilidade, segurança, e eficiência.
+Cenário de negócio / Concepção:
 
-* Forma resumida:
+O problema ou oportunidade percebida;
+As lojas MIEV, uma influente rede de departamentos na região de São Paulo, têm se destacado pelas vendas presenciais, mas percebeu a necessidade de expandir suas operações para o comércio eletrônico.
 
-Procurar produto de desejo: O usuário procura em nosso sistema o objeto de desejo e adiciona ao carrinho. Dentro do carrinho ficará salvo todos os produtos de desejo e mostrará o valor parcial de suas comprar sem o frete e demais valores a acrescentar.
+A descrição sucinta do produto de software que será produzido;
+Diante disso, está em desenvolvimento um novo projeto de software para criar uma plataforma de e-commerce, visando alcançar um maior número de clientes e integrar eficientemente os pontos de distribuição dos produtos. 
 
-Efetuar Login/cadastro: Após adicionar produtos ao carrinho é necessário q efetue o login ou cadastro caso seja a primeira compra. Na página de dados pessoais será necessário colocar todos os dados referente ao local de entrega e  documentos do usuário. 
+Identifique os clientes, usuários e demais envolvidos/impactados com o p
+Os clientes beneficiados serão consumidores que preferem comprar online, enquanto os usuários do sistema incluem a equipe interna de vendas, operadores de logística, e suporte ao cliente. 
 
-Escolher forma de pagamento: Com o login pronto podemos seguir para a parte de pagamento do produto, será necessário escolher entre cartão de crédito, débito, boleto bancário e pix. Ao escolher uma das opções de cartões é necessário informar nos campos necessários os dados do cartão, caso escolha o boleto bancário, o sistema irá gerar o boleto e encaminhar no e-mail cadastrado e por fim caso o pix seja a escolha deverá aguardar o sistema gerar o código para pagamento e o Qrcode. Após isso é só aguardar a confirmação do pagamento. 
+Modelo de caso de uso:
+Identificar casos de uso de negócio por ator (cumprir metas do usuário);
+Usuário: alguém que interage diretamente com o sistema (por exemplo, cliente).
+Gerente: um administrador deseja gerenciar o estoque ou monitorar vendas.
 
+Descrever os casos de uso de forma resumida;
+1. Procurar produto de desejo: O usuário busca um produto no sistema, adiciona ao carrinho e visualiza o valor parcial. O gerente monitora as vendas e o comportamento de busca dos usuários.
 
-Conferir status do pedido: Depois da confirmação do pedido uma nova abe abrirá com o número do pedido e seu  status, onde o usuário poderá conferir onde seu pedido se encontra: separação, em rota, entregue, com o código de rastreio pelos correios. 
+2. Efetuar Login/cadastro: O usuário faz login ou se cadastra após adicionar produtos ao carrinho, fornecendo dados pessoais. O gerente pode visualizar os novos cadastros e acompanhar o histórico de compras dos usuários.
 
-Confirmar recebimento do pedido: 
-Após os status do pedido se encontrar em "entregue" aparecerá um botão escrito "confirmar pedido" e outro "relatar problema" e assim a operação será encerrada. 
+3. Escolher forma de pagamento: O usuário escolhe a forma de pagamento (cartão, boleto ou Pix), insere os dados e aguarda a confirmação. O gerente acompanha as transações e pode intervir em caso de problemas ou fraudes no pagamento.
 
-Deixar avaliação: Após o pedido ser entregue será possível fazer uma avaliação tanto do site quanto do produto em específico, através de fotos e comentários, tanto na página inicial(quando se tratar da nossa empresa) quanto na de cada produto avaliado. 
+4. Conferir status do pedido: O usuário verifica o status do pedido (separação, rota, entregue) e acessa o código de rastreio. O gerente acompanha a logística e garante que os prazos de entrega sejam cumpridos.
 
-Relatar problema: Caso após o pedido constar como entregue e não tenha sido recebi é possível entrar em contato com o nosso número no rodapé da página ou abrir um formulário com uma explicação do problema que será enviado aos nossos analistas para resolverem da melhor forma.
+5. Confirmar recebimento do pedido: O usuário confirma o recebimento do pedido ou relata um problema, encerrando a operação. O gerente é notificado e intervém caso haja problemas relatados pelo usuário.
 
+6. Deixar avaliação: O usuário avalia o produto e o site, com a opção de enviar fotos e comentários. O gerente pode revisar as avaliações e tomar ações corretivas baseadas no feedback dos clientes.
 
-* Caso de Uso:
-![image](https://github.com/user-attachments/assets/bd517b0f-5e60-4514-8271-ec307db164c7)
+7. Relatar problema: O usuário entra em contato para relatar problemas com a entrega, preenchendo um formulário para análise. O gerente recebe a notificação, analisa o problema e coordena uma solução para o usuário.
 
-*Especificação de caso de Uso: 
+Descrever 1 caso de uso crítico/mais importante do sistema de forma completa;
 
-![image](https://github.com/user-attachments/assets/3f9b4acc-31d7-4b1f-a523-8f7efa7e12f8)
-
-
-![image](https://github.com/user-attachments/assets/a9390551-9082-4ba4-bfd0-4e91d6ad3f20)
-
-
-![image](https://github.com/user-attachments/assets/d49de419-b622-434d-9f1a-99475feeb26e)
-
+Desenvolver um diagrama de caso de uso UML para facilitar a visualização dos casos de uso listados no item 1.
