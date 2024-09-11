@@ -44,4 +44,4 @@ Modelo de Domínio:
 
 
 3. Descreva como a modelagem foi realizada:
-A modelagem foi baseada no tipo de modelo de domínio de classes descritivas, identificando as principais classes e atributos relevantes. Tendo como suporte o padrão de análise (GoF) para implementar a estruturação do modelo de domínio, através dos casos de uso tivemos a identificação das classes, bem como a definição de atributos necessários.
+A modelagem foi baseada no tipo de modelo de domínio de classes descritivas, tendo como suporte o padrão de análise (GoF) para implementar a estruturação do modelo de domínio, onde através dos casos de uso tivemos a identificação das classes, bem como a definição de atributos necessários.
