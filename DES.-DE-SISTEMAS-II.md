@@ -38,6 +38,9 @@ TG2 - Modelagem de negócio e prototipação
 
 Modelo de Domínio:
 
-1. Realize a modelagem de domínio para o projeto;
+1. Realize a modelagem de domínio para o projeto: e-commerce MIEV
 2. Vocês podem utilizar qualquer uma das 3 formas de realizar a modelagem, inclusive usar mais de uma forma;
-3. Descreva como a modelagem foi realizada. Por exemplo, quais partes foram definidas usando padrões de análise e quais modificações foram realizadas; quais partes foram descritas tendo como base os casos de uso, etc.;
+
+
+3. Descreva como a modelagem foi realizada:
+A modelagem foi baseada no tipo de modelo de domínio de classes descritivas, identificando as principais classes e atributos relevantes. Tendo como suporte o padrão de análise (GoF) para implementar a estruturação do modelo de domínio, através dos casos de uso tivemos a identificação das classes, bem como a definição de atributos necessários.
