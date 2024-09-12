@@ -33,6 +33,8 @@ Descrever os casos de uso de forma resumida;
 Descrever 1 caso de uso crítico/mais importante do sistema de forma completa;
 
 Desenvolver um diagrama de caso de uso UML para facilitar a visualização dos casos de uso listados no item 1.
+![WhatsApp Image 2024-09-11 at 21 00 32](https://github.com/user-attachments/assets/efe23e15-c4e3-49bd-b5dc-b7f11409789c)
+
 
 ----------------------------------------------------------------------------------------------------------------------------------------------------
 TG2 - Modelagem de negócio e prototipação
