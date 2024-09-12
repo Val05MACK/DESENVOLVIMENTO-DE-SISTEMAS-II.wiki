@@ -60,8 +60,8 @@ A modelagem foi baseada no tipo de modelo de domínio de classes descritivas, on
 * Contexto: E-commerces recebem visitas de clientes que desejam comprar seus produtos.
 * Problema: Os clientes podem selecionar e comprar diferentes produtos de uma loja online.
 * Fatores:
-• O cliente deve visualizar de forma clara os itens selecionados, seus preços e o total geral da compra.
-• Os hábitos de compra dos clientes devem ser coletados para posterior análise (pode ser automática); 
+O cliente deve visualizar de forma clara os itens selecionados, seus preços e o total geral da compra.
+Os hábitos de compra dos clientes devem ser coletados para posterior análise (pode ser automática); 
 assim, pode ser oferecida uma experiência de compra mais adequada.
 
 Prototipação:
