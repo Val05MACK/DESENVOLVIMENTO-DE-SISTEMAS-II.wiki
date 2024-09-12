@@ -43,7 +43,8 @@ Modelo de Domínio:
 
 1. Realize a modelagem de domínio para o projeto: e-commerce MIEV
 2. Vocês podem utilizar qualquer uma das 3 formas de realizar a modelagem, inclusive usar mais de uma forma;
-![image](https://github.com/user-attachments/assets/53e08fb9-e7ed-4cda-9d1d-c20c4816a596)
+![image](https://github.com/user-attachments/assets/36c84c1f-beb1-46d2-9135-820d68b7f2a7)
+
 
 
 
