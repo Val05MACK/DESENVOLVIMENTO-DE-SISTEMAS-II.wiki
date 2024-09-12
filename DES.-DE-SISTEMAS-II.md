@@ -31,6 +31,11 @@ Descrever os casos de uso de forma resumida;
 7. Relatar problema: O usuário entra em contato para relatar problemas com a entrega, preenchendo um formulário para análise. O gerente recebe a notificação, analisa o problema e coordena uma solução para o usuário.
 
 Descrever 1 caso de uso crítico/mais importante do sistema de forma completa;
+![image](https://github.com/user-attachments/assets/59e9102c-386f-454e-9428-178846e0b6a4)
+![image](https://github.com/user-attachments/assets/2d81ffa9-df5a-434d-aeab-11f8b6623055)
+![image](https://github.com/user-attachments/assets/6bf01183-e514-4afb-8be3-e02a6f08f7eb)
+![image](https://github.com/user-attachments/assets/31b8829c-a837-4afa-a7e1-036c4b941a27)
+
 
 Desenvolver um diagrama de caso de uso UML para facilitar a visualização dos casos de uso listados no item 1.
 ![WhatsApp Image 2024-09-11 at 21 00 32](https://github.com/user-attachments/assets/efe23e15-c4e3-49bd-b5dc-b7f11409789c)
