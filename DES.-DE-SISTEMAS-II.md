@@ -64,6 +64,8 @@ A modelagem foi baseada no tipo de modelo de domínio de classes descritivas, on
 O cliente deve visualizar de forma clara os itens selecionados, seus preços e o total geral da compra.
 Os hábitos de compra dos clientes devem ser coletados para posterior análise (pode ser automática); 
 assim, pode ser oferecida uma experiência de compra mais adequada.
+* Solução:: A melhor metáfora para o processo de compras online é baseada no conceito de carrinho de compra, análogo aos utilizados em lojas físicas. O carrinho de compras coleta informações sobre todos os produtos escolhidos pelo cliente. Um pedido do carrinho indica a quantidade e o produto selecionado. O cliente pode adicionar e remover itens ao longo da compra.
+
 
 Prototipação:
 
