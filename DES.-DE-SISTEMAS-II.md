@@ -38,7 +38,8 @@ Descrever 1 caso de uso crítico/mais importante do sistema de forma completa;
 
 
 Desenvolver um diagrama de caso de uso UML para facilitar a visualização dos casos de uso listados no item 1.
-![WhatsApp Image 2024-09-11 at 21 00 32](https://github.com/user-attachments/assets/efe23e15-c4e3-49bd-b5dc-b7f11409789c)
+![image](https://github.com/user-attachments/assets/a8d948b7-2d45-4ce9-97cc-867d8c568a26)
+
 
 
 ----------------------------------------------------------------------------------------------------------------------------------------------------
