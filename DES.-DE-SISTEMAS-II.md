@@ -79,7 +79,7 @@ Prototipação:
 TG3 - Levantamento e especificação de requisitos
 [DOC-20240918-WA0022. (1).pdf](https://github.com/user-attachments/files/17060095/DOC-20240918-WA0022.1.pdf)
 
-Levantamento de requisitos: 
+
 ![image](https://github.com/user-attachments/assets/cc7adfbd-8aaf-4a42-ac7f-f6603ad5d73a)
 ![image](https://github.com/user-attachments/assets/405434a1-08bc-402e-9c09-b91b4720c802)
 ![image](https://github.com/user-attachments/assets/70dea1c1-ff2f-4380-a9b1-09b14c985b78)
