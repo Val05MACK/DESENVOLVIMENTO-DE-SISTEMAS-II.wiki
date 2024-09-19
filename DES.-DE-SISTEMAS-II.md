@@ -79,3 +79,24 @@ Prototipação:
 TG3 - Levantamento e especificação de requisitos
 
 Levantamento de requisitos:
+![image](https://github.com/user-attachments/assets/cc7adfbd-8aaf-4a42-ac7f-f6603ad5d73a)
+![image](https://github.com/user-attachments/assets/405434a1-08bc-402e-9c09-b91b4720c802)
+![image](https://github.com/user-attachments/assets/70dea1c1-ff2f-4380-a9b1-09b14c985b78)
+![image](https://github.com/user-attachments/assets/8daa610e-7c37-4e4a-8377-b748563ed0ad)
+![image](https://github.com/user-attachments/assets/893a468a-34a3-4667-94d2-68bd3473a3b4)
+![image](https://github.com/user-attachments/assets/f04cce25-0ded-43dd-83eb-287b354fc075)
+![image](https://github.com/user-attachments/assets/c079f97a-cf24-493c-b7aa-ceb81c4ffae1)
+![image](https://github.com/user-attachments/assets/cc243eac-533f-4ad9-ba9e-abccdc522a93)
+![image](https://github.com/user-attachments/assets/f7e9a841-1551-4cce-88a6-960d1ac9fe06)
+![image](https://github.com/user-attachments/assets/8671a4fa-70d5-43c6-be15-2b03d0174776)
+![image](https://github.com/user-attachments/assets/a2d20ad6-59e8-4c0a-a8ec-8f4d0444efc5)
+
+
+
+
+
+
+
+
+
+
