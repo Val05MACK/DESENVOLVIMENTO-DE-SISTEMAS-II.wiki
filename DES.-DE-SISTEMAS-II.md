@@ -98,10 +98,22 @@ TG3 - Levantamento e especificação de requisitos
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
 
 TG5 - Diagrama de Sequência
+
 *Crie um diagrama de sequência de projeto, considerando o caso de uso principal do sistema.
 •Aplique padrões GRASP para definir adequadamente responsabilidades aos objetos.
 •Descreva como os padrões foram aplicados e o motivo de sua utilização.
 
+![image](https://github.com/user-attachments/assets/7bfbb0c7-55ee-4c20-a3a2-69b986d03c0d)
+
+Controlador: O uso de um objeto controlador (provavelmente a classe ControladorConfirmarPedido) é apropriado para coordenar as interações, especialmente no que diz respeito a operações de confirmação e validação do pedido.
+
+Especialista em Informação: Cada objeto parece realizar ações baseadas em seu próprio conjunto de responsabilidades. Por exemplo, o GerenciadorPedidos é responsável por criar e gerenciar os pedidos, enquanto o ValidadorCodigo valida o código inserido. Isso está alinhado com o padrão de Especialista em Informação.
+
+Baixo Acoplamento: A separação entre as classes e o uso de mensagens entre elas indicam uma tentativa de manter o baixo acoplamento, o que é uma boa prática para facilitar a manutenção do sistema.
+
+Alta Coesão: As responsabilidades são divididas de maneira que cada classe tenha uma função específica e coesa. Por exemplo, o ValidadorCodigo tem uma única responsabilidade relacionada à validação.
+
+A estrutura do diagrama é coerente com os padrões de design de software focados em responsabilidade, coesão e acoplamento.
 
 
 
