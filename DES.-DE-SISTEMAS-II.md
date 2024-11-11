@@ -97,7 +97,7 @@ TG3 - Levantamento e especificação de requisitos
                                                              2 BIMESTRE - DSII
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
 
-TG5 - Diagrama de Sequência
+TG4 - Diagrama de Sequência
 
 *Crie um diagrama de sequência de projeto, considerando o caso de uso principal do sistema.
 
@@ -118,8 +118,27 @@ Baixo Acoplamento: A separação entre as classes e o uso de mensagens entre ela
 
 Alta Coesão: As responsabilidades são divididas de maneira que cada classe tenha uma função específica e coesa. Por exemplo, o ValidadorCodigo tem uma única responsabilidade relacionada à validação.
 
+---------------------------------------------------------------------------------------------------------------------------------------------------------
 
+TG5 - Modularização
 
+Uso do diagrama de componentes para representar módulos/componentes do sistema.
+
+• Elabore uma visão de alto nível do sistema do projeto, utilizando o diagrama de componentes. Descreva o motivo de um componente estar conectado a outro.
+• Atualizar a Wiki do projeto com o novo artefato.
+
+![image](https://github.com/user-attachments/assets/9c020a85-22fb-47c6-b015-46854ac7106d)
+
+ Pagamento → GerenciadorPedido
+• O componente Pagamento está ligado ao GerenciadorPedido porque o processo de pagamento pode estar associado à gestão dos pedidos. Por exemplo, ao confirmar um pagamento, o sistema pode atualizar o status do pedido para "Pago" ou "Processando".
+• GerenciadorPedido → Autenticador
+• GerenciadorPedido se conecta ao Autenticador para validar a identidade do usuário antes de permitir operações no pedido. Esse vínculo garante que apenas usuários autenticados possam visualizar, editar ou confirmar pedidos, adicionando segurança ao gerenciamento.
+•  Autenticador → SGBD
+• O Autenticador se conecta ao SGBD (Sistema de Gerenciamento de Banco de Dados) para consultar e verificar as credenciais de autenticação armazenadas. O banco de dados contém informações de login e segurança que permitem ao autenticador validar a identidade do usuário.
+•  GerenciadorPedido → SGBD
+• O GerenciadorPedido acessa o SGBD para armazenar e recuperar dados relacionados aos pedidos, como status, detalhes dos itens e informações do cliente. Isso possibilita o acompanhamento e a atualização dos pedidos de forma eficiente.
+•  Autenticador → SGBD
+•  O componente Autenticador também está conectado ao SGBD para validar as credenciais dos usuários e garantir que o acesso seja concedido apenas a usuários autenticados. Esse acesso ao banco de dados é essencial para realizar a verificação segura de identidades.
 
 
 
