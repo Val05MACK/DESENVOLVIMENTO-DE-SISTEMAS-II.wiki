@@ -140,6 +140,21 @@ Uso do diagrama de componentes para representar módulos/componentes do sistema.
 •  Autenticador → SGBD
 •  O componente Autenticador também está conectado ao SGBD para validar as credenciais dos usuários e garantir que o acesso seja concedido apenas a usuários autenticados. Esse acesso ao banco de dados é essencial para realizar a verificação segura de identidades.
 
+---------------------------------------------------------------------------------------------------------------------------------------------------------
+TG6 - Descrição da arquitetura do sistema
+
+* Utilizar o diagrama de pacotes para representar a arquitetura do sistema do projeto.
+* Utilizar como base uma das arquiteturas apresentadas (camadas, limpa, microsserviços, etc).
+* Atualizar a Wiki do projeto.
+
+![image](https://github.com/user-attachments/assets/1f8561ae-a4a5-412d-b024-cd5ef89a9ed1)
+
+O sistema de e-commerce foi organizado em quatro camadas principais: Apresentação, Negócio, Persistência e Banco de Dados. 
+Na Camada de Apresentação, estão os componentes que lidam diretamente com o usuário, como a TelaHome, que exibe os produtos disponíveis, a TelaProduto, que mostra os detalhes de um produto, e a TelaCarrinho, onde o cliente pode ver e gerenciar os itens que adicionou para compra. Esses componentes são responsáveis por obter as ações do usuário e enviá-las para os componentes da Camada de Negócio, que fazem  o processamento dessas ações.
+Na Camada de Negócio, encontram-se os componentes que implementam as regras e operações principais do sistema, como o MngProduto, que gerencia as operações relacionadas aos produtos; o MngCliente, responsável pelas operações relacionadas aos clientes, como cadastro ou atualização de dados; e o MngPedido, que cuida do processamento de pedidos. Esses componentes recebem as informações da Camada de Apresentação e aplicam as regras de negócio.
+A Camada de Persistência contém os componentes DAOs, que são responsáveis por interagir diretamente com o banco de dados. Os principais componentes dessa camada são o DaoProduto, que realiza operações na tabela de produtos; o DaoCliente, que manipula os dados da tabela de clientes; e o DaoPedido, que gerencia as informações relacionadas aos pedidos. 
+A Camada de  Banco de Dados armazena os dados manipulados pelo sistema. Nessa camada, encontram-se as tabelas, como a TabelaProduto, que guarda as informações dos produtos; a TabelaCliente, que armazena os dados dos clientes; e a TabelaPedido, onde são registrados os dados dos pedidos feitos. Os DAOs da camada de Persistência acessam essas tabelas para salvar, buscar ou atualizar informações
+
 
 
 
